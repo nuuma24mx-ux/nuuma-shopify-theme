@@ -92,7 +92,7 @@ body.nuuma-homepage {
 }
 @media (max-width: 749px) {
   .nu-home__hero { min-height: 68rem; align-items: end; }
-  .nu-home__hero > .nu-home__photo { height: 70%; object-position: 78% center; }
+  .nu-home__hero > .nu-home__photo { height: 70%; object-position: 92% center; }
   .nu-home__hero-shade { background: linear-gradient(0deg,#1c1c1b 24%,rgba(28,28,27,.96) 35%,rgba(28,28,27,.25) 67%,transparent); }
   .nu-home__hero-content { padding: 32rem 0 3.4rem; }
   .nu-home__hero h1 { font-size: clamp(3.4rem,9vw,4.8rem); max-width: 46rem; margin-block: 1.3rem; }
