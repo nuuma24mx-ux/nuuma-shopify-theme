@@ -1,0 +1,21 @@
+.nu-wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, .24);
+  transition: transform .2s ease, background-color .2s ease;
+}
+.nu-wa-float:hover { background: #1fbd5b; transform: translateY(-2px); }
+.nu-wa-float:focus-visible { outline: 3px solid #151515; outline-offset: 3px; }
+.nu-wa-float svg { display: block; width: 31px; height: 31px; }
+@media (prefers-reduced-motion: reduce) {
+  .nu-wa-float { transition: none; }
+}
