@@ -72,7 +72,7 @@
         <div class="nu-footer__contact">
           <h2>Hablemos</h2>
           {%- if section.settings.email != blank -%}<a href="mailto:{{ section.settings.email | escape }}">{{ section.settings.email | escape }}</a>{%- endif -%}
-          {%- if section.settings.whatsapp_url != blank -%}<a href="{{ section.settings.whatsapp_url }}">WhatsApp {{ section.settings.whatsapp | escape }}</a>{%- endif -%}
+          {%- if section.settings.whatsapp_url != blank -%}<a href="{{ section.settings.whatsapp_url }}">Atención al cliente por WhatsApp {{ section.settings.whatsapp | escape }}</a>{%- endif -%}
         </div>
       </div>
       {%- for block in section.blocks -%}{%- if block.type == '@app' -%}{% render block %}{%- endif -%}{%- endfor -%}
